@@ -8,22 +8,22 @@
       "name": "MadeAgentic Support",
       "url": "https://madeagentic.com/docs/api",
       "email": "support@madeagentic.com"
-    },
-    "x-ms-connector-metadata": [
-      {
-        "propertyName": "Website",
-        "propertyValue": "https://madeagentic.com"
-      },
-      {
-        "propertyName": "Privacy policy",
-        "propertyValue": "https://madeagentic.com/legal/privacy"
-      },
-      {
-        "propertyName": "Categories",
-        "propertyValue": "Sales and CRM;Productivity"
-      }
-    ]
+    }
   },
+  "x-ms-connector-metadata": [
+    {
+      "propertyName": "Website",
+      "propertyValue": "https://madeagentic.com"
+    },
+    {
+      "propertyName": "Privacy policy",
+      "propertyValue": "https://madeagentic.com/legal/privacy"
+    },
+    {
+      "propertyName": "Categories",
+      "propertyValue": "Sales and CRM;Productivity"
+    }
+  ],
   "host": "core.madeagentic.com",
   "basePath": "/",
   "schemes": [
